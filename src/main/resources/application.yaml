@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: proplanning-api
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/proplanning}
+    username: ${DB_USER:proplanning}
+    password: ${DB_PASSWORD:}
+  # SMTP : définir SPRING_MAIL_HOST, SPRING_MAIL_PORT, SPRING_MAIL_USERNAME, SPRING_MAIL_PASSWORD.
+  # Sans SPRING_MAIL_HOST, les e-mails sont écrits dans la console au lieu d'être envoyés.
+
+app:
+  front-url: ${FRONT_URL:http://localhost:4200}
+  mail-from: ${MAIL_FROM:no-reply@localhost}
+  zone: ${APP_ZONE:Europe/Paris}
